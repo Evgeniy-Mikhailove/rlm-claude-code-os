@@ -132,13 +132,12 @@ python ~/.claude/orchestration/skill-evolve.py learn github-publish \
 | Category | Skills |
 |----------|--------|
 | Knowledge Graph | `graphify`, `graph-query` |
-| Agent Orchestration | `agentic-orchestration`, `agent-development`, `agent-memory-systems`, `claude-subagents-library` |
+| Agent Orchestration | `agentic-orchestration`, `agent-development`, `agent-management`, `agent-teams`, `agent-memory-systems`, `claude-subagents-library` |
 | Quality Loops | `content-loop`, `loop-build`, `verification-before-completion` |
-| Context Management | `context-engineering`, `session-context-mastery`, `memory-search` |
-| Code Quality | `code-review`, `systematic-debugging` |
-| Publishing | `github-publish`, `readme-generator` |
+| Context & Memory | `context-engineering`, `context-memory-sync`, `session-context-mastery`, `memory-search` |
+| Knowledge Architecture | `ai-knowledge-architect` |
 | Workflow | `incoming-intel`, `task-intake`, `hook-automation-patterns` |
-| Meta | `skill-creator`, `claude-md-writer` |
+| Meta | `skill-creator` |
 
 ---
 
